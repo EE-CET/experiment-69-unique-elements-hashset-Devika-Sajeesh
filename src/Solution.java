@@ -6,13 +6,29 @@ public class Solution {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         
-        // TODO: Read the integer N
+        // Read the integer N
+        int n = scanner.nextInt();
         
-        // TODO: Create a HashSet to store the integers
+        // Create a HashSet to store the integers
+        Set<Integer> uniqueNumbers = new HashSet<>();
         
-        // TODO: Loop N times to read the integers and add them to the HashSet
+        // Loop N times to read the integers and add them to the HashSet
+        for (int i = 0; i < n; i++) {
+            if (scanner.hasNextInt()) {
+                uniqueNumbers.add(scanner.nextInt());
+            }
+        }
         
-        // TODO: Iterate through the HashSet and print the unique numbers (space-separated)
+        // Iterate through the HashSet and print the unique numbers (space-separated)
+        boolean first = true;
+        for (Integer num : uniqueNumbers) {
+            if (!first) {
+                System.out.print(" ");
+            }
+            System.out.print(num);
+            first = false;
+        }
+        System.out.println();
         
         scanner.close();
     }
